@@ -1,0 +1,11 @@
+1. Load The Credit Card Dataset
+
+2. Data Pre-Processing Stage
+
+3. Data Analysis
+
+4. Spliting The Dataset in Training-Testing
+
+5. Model Building
+
+6. Evaluate Model
